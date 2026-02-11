@@ -1,0 +1,39 @@
+.login-bg {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.login-card {
+  width: 380px;
+  border-radius: 15px;
+  padding: 20px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.login-input {
+  height: 45px;
+  border-radius: 8px;
+}
+
+.login-btn {
+  height: 45px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
